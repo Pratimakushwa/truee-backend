@@ -119,6 +119,7 @@ router
         protect,
         adminOnly,
         upload.any(),
+        rejectSeoInProductUpdate,
         createProduct
     );
 
