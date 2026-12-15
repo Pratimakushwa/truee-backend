@@ -3,7 +3,7 @@ const {
   BetaAnalyticsDataClient
 } = require('@google-analytics/data');
 
-const ga4PropertyId = '566104815';
+const ga4PropertyId = '569261802';
 
 const analyticsClient = new BetaAnalyticsDataClient({
   keyFilename: path.resolve(
